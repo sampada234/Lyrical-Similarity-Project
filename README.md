@@ -36,7 +36,7 @@ The first run downloads the dataset ([`theelderemo/genius-lyrics-cleaned`](https
 | TF-IDF | 0.476 |
 | MiniLM | 0.549 |
 
-Key findings: see Section 11 of the notebook and the final report.
+Key findings: see the final report
 
 ## Repo layout
 ```
