@@ -63,8 +63,8 @@ Full discussion: `report/Sampada_Tumuluri_Final_Report.pdf`.
 Sampada_Tumuluri_Final_Project.ipynb   all code, with outputs
 requirements.txt
 README.md
-results/                               tables, figures, metrics.json (written by the notebook)
-report/                                final report (PDF)
+results.zip                               tables, figures, metrics.json (written by the notebook)
+Sampada_Tumuluri_Final_Report.pdf         final report (PDF)
 ```
 
 ## Limitations
